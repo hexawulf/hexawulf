@@ -73,7 +73,7 @@ Control hub running on my Raspberry Pi 5 that polls small read-only agents acros
 
 Manage cron jobs on a Raspberry Pi server with a pre-write diff preview, on-demand execution, and full run history. Lightweight read-only agents pull in scheduled crontabs and systemd timers from every other machine in the fleet.
 
-`React 18` `TypeScript` `Vite` `Tailwind` `Express` `PostgreSQL` `Drizzle` `Playwright`
+`React 19` `TypeScript` `Vite` `Tailwind` `Express` `PostgreSQL` `Drizzle` `Playwright`
 
 </td>
 <td width="50%" valign="top">
@@ -137,7 +137,7 @@ Real isolated MariaDB 11.4 databases in the browser with a live schema tree, mul
 
 Organize, search, and share code snippets with multi-facet language/tag filtering, an inline Snippet Inspector Drawer, a `⌘K`/`Ctrl+K` command palette, collections, five Prism syntax themes, and drag-and-drop JSON round-trip import/export.
 
-`React 18` `TypeScript` `Tailwind` `Radix UI` `Express` `PostgreSQL` `Drizzle` `Playwright`
+`React 19` `TypeScript` `Tailwind` `Radix UI` `Express` `PostgreSQL` `Drizzle` `Playwright`
 
 </td>
 <td width="50%" valign="top">
@@ -151,7 +151,7 @@ Organize, search, and share code snippets with multi-facet language/tag filterin
 
 Write and preview Markdown in real time on the Monaco Editor with KaTeX math rendering and syntax highlighting. Everything stays local in the browser with one-click export to `.md`, HTML, or PDF—built for CS course notes and technical docs.
 
-`React 18` `TypeScript` `Vite` `Tailwind` `Monaco Editor` `KaTeX` `Vitest`
+`React 19` `TypeScript` `Vite` `Tailwind` `Monaco Editor` `KaTeX` `Vitest`
 
 </td>
 </tr>
