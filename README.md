@@ -69,7 +69,7 @@ Control hub running on my Raspberry Pi 5 that polls small read-only agents acros
 
 [![Live](https://img.shields.io/badge/Live-pitasker.dev-0d9488?style=flat-square&logo=linux&logoColor=white)](https://pitasker.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiTasker)
-[![Release](https://img.shields.io/badge/Release-v3.0.0-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v3.0.0)
+[![Release](https://img.shields.io/badge/Release-v3.1.0-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v3.1.0)
 
 Manage cron jobs on a Raspberry Pi server with a pre-write diff preview, on-demand execution, and full run history. Lightweight read-only agents pull in scheduled crontabs and systemd timers from every other machine in the fleet.
 
