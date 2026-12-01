@@ -65,13 +65,13 @@ Control hub running on my Raspberry Pi 5 that polls small read-only agents acros
 <td width="50%" valign="top">
 
 ### ⏱️ [PiTasker](https://github.com/hexawulf/PiTasker)
-*Web UI for crontabs and scheduled tasks across a Linux fleet*
+*Crontab builder and read-only cron view for a Linux fleet*
 
 [![Live](https://img.shields.io/badge/Live-pitasker.dev-0d9488?style=flat-square&logo=linux&logoColor=white)](https://pitasker.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiTasker)
-[![Release](https://img.shields.io/badge/Release-v3.1.0-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v3.1.0)
+[![Release](https://img.shields.io/badge/Release-v4.0.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v4.0.1)
 
-Manage cron jobs on a Raspberry Pi server with a pre-write diff preview, on-demand execution, and full run history. Lightweight read-only agents pull in scheduled crontabs and systemd timers from every other machine in the fleet.
+Build crontabs for every machine in the fleet with a plain-language schedule builder, lint and a 24-hour timeline, then install them with a hash-guarded snippet. Lightweight read-only agents pull in crontabs and systemd timers; PiTasker itself never writes a crontab or runs a job.
 
 `React 19` `TypeScript` `Vite` `Tailwind` `Express` `PostgreSQL` `Drizzle` `Playwright`
 
