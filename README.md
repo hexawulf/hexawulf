@@ -69,7 +69,7 @@ Control hub running on my Raspberry Pi 5 that polls small read-only agents acros
 
 [![Live](https://img.shields.io/badge/Live-pitasker.dev-0d9488?style=flat-square&logo=linux&logoColor=white)](https://pitasker.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiTasker)
-[![Release](https://img.shields.io/badge/Release-v4.0.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v4.0.1)
+[![Release](https://img.shields.io/badge/Release-v4.0.2-2563eb?style=flat-square)](https://github.com/hexawulf/PiTasker/releases/tag/v4.0.2)
 
 Build crontabs for every machine in the fleet with a plain-language schedule builder, lint and a 24-hour timeline, then install them with a hash-guarded snippet. Lightweight read-only agents pull in crontabs and systemd timers; PiTasker itself never writes a crontab or runs a job.
 
