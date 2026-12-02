@@ -37,7 +37,7 @@
 
 [![Website](https://img.shields.io/badge/Website-containeryard.org-0d9488?style=flat-square&logo=docker&logoColor=white)](https://containeryard.org)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/ContainerYard)
-[![Release](https://img.shields.io/badge/Release-v6.2.0-2563eb?style=flat-square)](https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.0)
+[![Release](https://img.shields.io/badge/Release-v6.2.1-2563eb?style=flat-square)](https://github.com/hexawulf/ContainerYard/releases/tag/v6.2.1)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fcontaineryard-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/containeryard)
 
 Real-time log streaming, Compose stack views, proactive alerting, and per-container metrics across multiple Docker and cAdvisor hosts, complete with RBAC roles and an audit log. Published as a multi-arch (`amd64` / `arm64`) image with Playwright E2E in CI, SBOM, and provenance attestations.
@@ -52,7 +52,7 @@ Real-time log streaming, Compose stack views, proactive alerting, and per-contai
 
 [![Live](https://img.shields.io/badge/Live-pideck.dev-0d9488?style=flat-square&logo=raspberrypi&logoColor=white)](https://pideck.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiDeck)
-[![Release](https://img.shields.io/badge/Release-v3.0.0-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v3.0.0)
+[![Release](https://img.shields.io/badge/Release-v3.0.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v3.0.1)
 
 Control hub running on my Raspberry Pi 5 that polls small read-only agents across LAN machines, cloud VPSes (over WireGuard), and a Synology NAS. Shows live system metrics with 24 h history, remote logs, Docker & PM2 apps, systemd services with alerts, and cron jobs behind Google sign-in.
 
@@ -100,7 +100,7 @@ Generates RSA PGP and Ed25519/RSA-4096 SSH key pairs with 128-bit token download
 
 [![Live](https://img.shields.io/badge/Live-py--scratchpad.com-0d9488?style=flat-square&logo=python&logoColor=white)](https://py-scratchpad.com)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/py-scratchpad)
-[![Release](https://img.shields.io/badge/Release-v0.3.12-2563eb?style=flat-square)](https://github.com/hexawulf/py-scratchpad/releases/tag/v0.3.12)
+[![Release](https://img.shields.io/badge/Release-v0.3.14-2563eb?style=flat-square)](https://github.com/hexawulf/py-scratchpad/releases/tag/v0.3.14)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fpy--scratchpad-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/py-scratchpad)
 
 A fast Python editor built to sit next to a course lecture: runs Python client-side via WebAssembly (Pyodide) with edge-cached cold loads, CodeMirror 6 highlighting, autosave, and byte-for-byte `.py` import/export. No backend, no accounts.
