@@ -38,6 +38,7 @@
 [![Live](https://img.shields.io/badge/Live-pideck.dev-0d9488?style=flat-square&logo=raspberrypi&logoColor=white)](https://pideck.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiDeck)
 [![Release](https://img.shields.io/badge/Release-v3.2.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1)
+[![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fpideck-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/pideck)
 
 Hub on my Raspberry Pi 5 that polls small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. Live metrics with 90-day history, a fast log viewer, Docker & PM2 apps, systemd services and cron, with alerts sent to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at [pideck.dev/demo](https://pideck.dev/demo), or run `0xwulf/pideck` with Docker.
 
