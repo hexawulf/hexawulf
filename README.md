@@ -83,7 +83,7 @@ Build crontabs for every machine in the fleet with a plain-language schedule bui
 
 [![Live](https://img.shields.io/badge/Live-keyjolt.dev-0d9488?style=flat-square&logo=spring&logoColor=white)](https://keyjolt.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/KeyJolt)
-[![Release](https://img.shields.io/badge/Release-v1.4.0-2563eb?style=flat-square)](https://github.com/hexawulf/KeyJolt/releases/tag/v1.4.0)
+[![Release](https://img.shields.io/badge/Release-v1.4.1-2563eb?style=flat-square)](https://github.com/hexawulf/KeyJolt/releases/tag/v1.4.1)
 
 Generates RSA PGP and Ed25519/RSA-4096 SSH key pairs with 128-bit token download links, Bucket4j rate limiting, strict CSP/HSTS headers, and secure random-overwrite deletion after 5 minutes. Backed by 100 JUnit tests (80% JaCoCo coverage gate), Playwright smoke tests, and Trivy scanning.
 
@@ -133,7 +133,7 @@ Real isolated MariaDB 11.4 databases in the browser with a live schema tree, mul
 
 [![Live](https://img.shields.io/badge/Live-codepatchwork.com-0d9488?style=flat-square)](https://codepatchwork.com)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/CodePatchwork)
-[![Release](https://img.shields.io/badge/Release-v3.1.0-2563eb?style=flat-square)](https://github.com/hexawulf/CodePatchwork/releases/tag/v3.1.0)
+[![Release](https://img.shields.io/badge/Release-v3.1.1-2563eb?style=flat-square)](https://github.com/hexawulf/CodePatchwork/releases/tag/v3.1.1)
 
 Organize, search, and share code snippets with multi-facet language/tag filtering, an inline Snippet Inspector Drawer, a `⌘K`/`Ctrl+K` command palette, collections, five Prism syntax themes, and drag-and-drop JSON round-trip import/export.
 
