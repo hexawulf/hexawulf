@@ -32,6 +32,20 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🍓 [PiDeck](https://github.com/hexawulf/PiDeck)
+*One dashboard for my whole Raspberry Pi and Linux fleet*
+
+[![Live](https://img.shields.io/badge/Live-pideck.dev-0d9488?style=flat-square&logo=raspberrypi&logoColor=white)](https://pideck.dev)
+[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiDeck)
+[![Release](https://img.shields.io/badge/Release-v3.2.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1)
+
+Hub on my Raspberry Pi 5 that polls small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. Live metrics with 90-day history, a fast log viewer, Docker & PM2 apps, systemd services and cron, with alerts sent to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at [pideck.dev/demo](https://pideck.dev/demo), or run `0xwulf/pideck` with Docker.
+
+`React 19` `TypeScript` `Vite` `Tailwind` `Express` `PostgreSQL` `Docker` `Playwright`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🐳 [ContainerYard](https://github.com/hexawulf/ContainerYard)
 *Log-first multi-host Docker observability dashboard*
 
@@ -43,20 +57,6 @@
 Real-time log streaming, Compose stack views, proactive alerting, and per-container metrics across multiple Docker and cAdvisor hosts, complete with RBAC roles and an audit log. Published as a multi-arch (`amd64` / `arm64`) image with Playwright E2E in CI, SBOM, and provenance attestations.
 
 `React 19` `Express 5` `TypeScript` `Prisma` `SQLite` `Redis` `Playwright` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍓 [PiDeck](https://github.com/hexawulf/PiDeck)
-*One dashboard for my whole Raspberry Pi and Linux fleet*
-
-[![Live](https://img.shields.io/badge/Live-pideck.dev-0d9488?style=flat-square&logo=raspberrypi&logoColor=white)](https://pideck.dev)
-[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiDeck)
-[![Release](https://img.shields.io/badge/Release-v3.2.1-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v3.2.1)
-
-Hub on my Raspberry Pi 5 that polls small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. Live metrics with 90-day history, a fast log viewer, Docker & PM2 apps, systemd services and cron, with alerts sent to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at [pideck.dev/demo](https://pideck.dev/demo), or run `0xwulf/pideck` with Docker.
-
-`React 19` `TypeScript` `Vite` `Tailwind` `Express` `PostgreSQL` `Docker` `Playwright`
 
 </td>
 </tr>
