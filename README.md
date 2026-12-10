@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-0xwulf.dev-0d9488?style=for-the-badge)](https://0xwulf.dev)
 [![Homelab](https://img.shields.io/badge/🍓_Homelab-piapps.dev-C51A4A?style=for-the-badge)](https://piapps.dev)
-[![Workstation](https://img.shields.io/badge/🐧_Workstation-linuxsvr.org-E95420?style=for-the-badge)](https://linuxsvr.org)
+[![Workstation](https://img.shields.io/badge/🐧_Workstation-linuxsvr.org-1793D1?style=for-the-badge)](https://linuxsvr.org)
 [![Email](https://img.shields.io/badge/📧_Email-dev@0xwulf.dev-2563eb?style=for-the-badge)](mailto:dev@0xwulf.dev)
 
 </div>
@@ -19,9 +19,9 @@
 
 - 🎓 **B.A. Computer Science** student at International University of Applied Sciences (IU Germany) — focused on Java, SQL, software engineering, and web architecture
 - 📜 **M.A. in Sinology** — background in classical Chinese language, philology, and philosophy
-- 🍓 **Self-Hosted Infrastructure** — I run a multi-node Ubuntu 26.04 homelab fronted by a Raspberry Pi 5 edge server ([piapps.dev](https://piapps.dev)) with Nginx, Cloudflare, Docker, and WireGuard connecting LAN hosts, a Synology NAS, and cloud VPSes
+- 🍓 **Self-Hosted Infrastructure** — I run a multi-node homelab on Raspberry Pi 5 servers (Ubuntu 26.04.1 LTS Server), fronted by a Pi 5 edge server ([piapps.dev](https://piapps.dev)) with Nginx, Cloudflare, Docker, and WireGuard connecting LAN hosts, a Synology NAS, and cloud VPSes
 - 🧪 **Quality & Hardening First** — every project below ships with automated CI, unit/integration suites (JUnit / Vitest), Playwright E2E browser tests, and dependency/container scanning
-- 🐧 **Linux Daily Driver** — Ubuntu across workstation ([`zk@linuxsvr`](https://linuxsvr.org)) and servers
+- 🐧 **Linux Daily Driver** — [Omarchy](https://omarchy.org) (Arch Linux + Hyprland) on every workstation ([`zk@linuxsvr`](https://linuxsvr.org)); Ubuntu 26.04.1 LTS Server only on the Raspberry Pis
 
 ---
 
@@ -190,7 +190,9 @@ Write and preview Markdown in real time on the Monaco Editor with KaTeX math ren
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 ### **Infrastructure, Testing & Workflow**
-![Ubuntu](https://img.shields.io/badge/Ubuntu_26.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Omarchy](https://img.shields.io/badge/Omarchy-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-00A4CC?style=for-the-badge&logo=hyprland&logoColor=white)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server_26.04.1_LTS-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
