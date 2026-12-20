@@ -52,10 +52,10 @@ Hub on my Raspberry Pi 5 that polls small read-only agents on LAN machines, clou
 
 [![Website](https://img.shields.io/badge/Website-containeryard.org-0d9488?style=flat-square&logo=docker&logoColor=white)](https://containeryard.org)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/ContainerYard)
-[![Release](https://img.shields.io/badge/Release-v7.0.1-2563eb?style=flat-square)](https://github.com/hexawulf/ContainerYard/releases/tag/v7.0.1)
+[![Release](https://img.shields.io/badge/Release-v7.1.0-2563eb?style=flat-square)](https://github.com/hexawulf/ContainerYard/releases/tag/v7.1.0)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fcontaineryard-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/containeryard)
 
-Real-time log streaming, live container events, Compose stack views, alerts to ntfy or a webhook, and per-container metrics across multiple Docker and cAdvisor hosts, complete with RBAC roles and an audit log. Published as a multi-arch (`amd64` / `arm64`) image with Playwright E2E in CI, SBOM, and provenance attestations.
+Real-time log streaming, live container events, Compose stack views, alerts to ntfy or a webhook, and per-container metrics across multiple Docker and cAdvisor hosts, complete with RBAC roles and an audit log. Published as a multi-arch (`amd64` / `arm64`) image with Playwright E2E in CI, SBOM, and provenance attestations. Try it on made-up data at [containeryard.org/demo](https://containeryard.org/demo).
 
 `React 19` `Express 5` `TypeScript` `Prisma` `SQLite` `Redis` `Playwright` `Docker`
 
