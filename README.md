@@ -20,7 +20,7 @@ One dashboard for a whole fleet of Raspberry Pi and Linux machines.<br><br>
 <a href="https://pideck.dev/demo"><b>Live demo</b></a> · <a href="https://github.com/hexawulf/PiDeck">Source</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://containeryard.org"><img src="assets/containeryard.webp" width="100%" alt="ContainerYard dashboard listing Docker containers with live metrics"></a>
+<a href="https://containeryard.org"><img src="assets/containeryard-light.webp" width="100%" alt="ContainerYard dashboard listing Docker containers with live metrics"></a>
 <h3>ContainerYard</h3>
 Live logs and metrics for Docker containers across several hosts.<br><br>
 <a href="https://containeryard.org/demo"><b>Live demo</b></a> · <a href="https://github.com/hexawulf/ContainerYard">Source</a>
@@ -47,7 +47,7 @@ VeraCrypt-compatible and Cryptomator vaults in the Omarchy bar.<br><br>
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://themes.omarchy.org/themes/sumika"><img src="assets/theme-sumika.webp" width="100%" alt="Sumika theme: a small robot facing a treehouse at dawn"></a>
+<a href="https://themes.omarchy.org/themes/sumika"><img src="assets/theme-sumika-treehouse.webp" width="100%" alt="Sumika theme: a small robot facing a treehouse at dawn"></a>
 <b><a href="https://themes.omarchy.org/themes/sumika">Sumika</a></b> 機械の栖 · light
 </td>
 <td width="50%" valign="top">
