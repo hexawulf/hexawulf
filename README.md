@@ -21,7 +21,9 @@
 - 📜 **M.A. in Sinology** — background in classical Chinese language, philology, and philosophy
 - 🍓 **Self-Hosted Infrastructure** — I run a multi-node homelab on Raspberry Pi 5 servers (Ubuntu 26.04.1 LTS Server), fronted by a Pi 5 edge server ([piapps.dev](https://piapps.dev)) with Nginx, Cloudflare, Docker, and WireGuard connecting LAN hosts, a Synology NAS, and cloud VPSes
 - 🧪 **Quality & Hardening First** — every project below ships with automated CI, unit/integration suites (JUnit / Vitest), Playwright E2E browser tests, and dependency/container scanning
-- 🐧 **Linux Daily Driver** — [Omarchy](https://omarchy.org) (Arch Linux + Hyprland) on every workstation ([`zk@linuxsvr`](https://linuxsvr.org)); Ubuntu 26.04.1 LTS Server only on the Raspberry Pis
+- 🐧 **Omarchy Linux: Daily Driver, Themes & Tools** — [Omarchy](https://omarchy.org) (Arch Linux + Hyprland) runs on every workstation ([`zk@linuxsvr`](https://linuxsvr.org)); Ubuntu 26.04.1 LTS Server only on the Raspberry Pis. I also build for it:
+  - 🎨 **[Omarchy themes](https://themes.omarchy.org/artists/hexawulf)** on the Theme Marketplace: [Kiri-kage](https://themes.omarchy.org/themes/kiri-kage) (dark), plus [Sekigan](https://themes.omarchy.org/themes/sekigan), [Azure Automaton](https://themes.omarchy.org/themes/azure-automaton), [Mochen](https://themes.omarchy.org/themes/mochen) and [Sumika](https://themes.omarchy.org/themes/sumika) (light)
+  - 🔐 **[Oppacrypt](https://github.com/hexawulf/oppacrypt)** — an Omarchy bar plugin to open, close and create VeraCrypt-compatible encrypted vaults, with Cryptomator support; built on my Go CLI [oppacrypt-cli](https://github.com/hexawulf/oppacrypt-cli)
 
 ---
 
@@ -37,7 +39,7 @@
 
 [![Live](https://img.shields.io/badge/Live-pideck.dev-0d9488?style=flat-square&logo=raspberrypi&logoColor=white)](https://pideck.dev)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/PiDeck)
-[![Release](https://img.shields.io/badge/Release-v4.0.2-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v4.0.2)
+[![Release](https://img.shields.io/badge/Release-v4.0.3-2563eb?style=flat-square)](https://github.com/hexawulf/PiDeck/releases/tag/v4.0.3)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fpideck-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/pideck)
 
 Hub on my Raspberry Pi 5 that polls small read-only agents on LAN machines, cloud VPSes (over WireGuard) and a Synology NAS. Live metrics with 90-day history, a fast log viewer, Docker & PM2 apps, systemd services and cron, with alerts sent to ntfy, a signed webhook or an Uptime Kuma push monitor. Try the real app on a synthetic fleet at [pideck.dev/demo](https://pideck.dev/demo), or run `0xwulf/pideck` with Docker.
@@ -101,7 +103,7 @@ Generates RSA PGP and Ed25519/RSA-4096 SSH key pairs with 128-bit token download
 
 [![Live](https://img.shields.io/badge/Live-py--scratchpad.com-0d9488?style=flat-square&logo=python&logoColor=white)](https://py-scratchpad.com)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/py-scratchpad)
-[![Release](https://img.shields.io/badge/Release-v0.4.1-2563eb?style=flat-square)](https://github.com/hexawulf/py-scratchpad/releases/tag/v0.4.1)
+[![Release](https://img.shields.io/badge/Release-v0.4.2-2563eb?style=flat-square)](https://github.com/hexawulf/py-scratchpad/releases/tag/v0.4.2)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fpy--scratchpad-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/py-scratchpad)
 
 A fast Python editor built to sit next to a course lecture: runs Python client-side via WebAssembly (Pyodide) with edge-cached cold loads, CodeMirror 6 highlighting, autosave, and byte-for-byte `.py` import/export. No backend, no accounts.
@@ -116,7 +118,7 @@ A fast Python editor built to sit next to a course lecture: runs Python client-s
 
 [![Live](https://img.shields.io/badge/Live-sql--scratchpad.com-0d9488?style=flat-square&logo=mariadb&logoColor=white)](https://sql-scratchpad.com)
 [![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/hexawulf/sql-scratchpad)
-[![Release](https://img.shields.io/badge/Release-v0.5.0-2563eb?style=flat-square)](https://github.com/hexawulf/sql-scratchpad/releases/tag/v0.5.0)
+[![Release](https://img.shields.io/badge/Release-v0.5.2-2563eb?style=flat-square)](https://github.com/hexawulf/sql-scratchpad/releases/tag/v0.5.2)
 [![Docker Hub](https://img.shields.io/badge/Docker-0xwulf%2Fsql--scratchpad-2496ED?style=flat-square&logo=docker&logoColor=white)](https://hub.docker.com/r/0xwulf/sql-scratchpad)
 
 Real isolated MariaDB 11.4 databases in the browser with a live schema tree, multi-tab SQL editor, and result grid. Load the built-in library dataset or import your own `.sql` dump; each workspace runs under its own database user and auto-purges after 2 h idle.
