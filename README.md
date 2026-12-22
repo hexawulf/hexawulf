@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-Computer science student with an M.A. in Sinology. I run a Raspberry Pi homelab and build the tools I need for it, with a focus on security. My daily driver is [Omarchy](https://omarchy.org), and I make themes and a plugin for it. The four projects below are tested automatically on every change, and each release is signed, with build provenance you can verify.
+Computer science student with an M.A. in Sinology. I run a Raspberry Pi homelab and build the tools I need for it, with a focus on security. My daily driver is [Omarchy](https://omarchy.org), and I make themes and a plugin for it. All four projects below enforce CI gates on every commit and ship signed releases with attested build provenance.
 
 **[0xwulf.dev](https://0xwulf.dev)** · **[piapps.dev](https://piapps.dev)** · **[linuxsvr.org](https://linuxsvr.org)** · **[linux-machine.com](https://linux-machine.com)** · **[dev@0xwulf.dev](mailto:dev@0xwulf.dev)**
 
