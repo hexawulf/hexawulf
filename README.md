@@ -51,8 +51,8 @@ VeraCrypt-compatible and Cryptomator vaults in the Omarchy bar.<br><br>
 <b><a href="https://themes.omarchy.org/themes/sumika">Sumika</a></b> 機械の栖 · light
 </td>
 <td width="50%" valign="top">
-<a href="https://themes.omarchy.org/themes/azure-automaton"><img src="assets/theme-azure-automaton.webp" width="100%" alt="Azure Automaton theme: a robot walking to a cottage in a watercolor meadow"></a>
-<b><a href="https://themes.omarchy.org/themes/azure-automaton">Azure Automaton</a></b> 天青機偶 · light
+<a href="https://themes.omarchy.org/themes/oppacrypt"><img src="assets/theme-oppacrypt.webp" width="100%" alt="Oppacrypt theme: a teal robot guarding a round vault door in the fog"></a>
+<b><a href="https://themes.omarchy.org/themes/oppacrypt">Oppacrypt</a></b> · dark, animated
 </td>
 </tr>
 <tr>
